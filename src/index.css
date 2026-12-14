@@ -1,0 +1,281 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --theme-primary: #00687B;
+  --theme-on-primary: #FFFFFF;
+  --theme-primary-container: #008096;
+  --theme-on-primary-container: #FFFFFF;
+  --theme-secondary: #2A48A3;
+  --theme-on-secondary: #FFFFFF;
+  --theme-secondary-container: #DCE4FF;
+  --theme-on-secondary-container: #163285;
+  --theme-tertiary: #8A5A00;
+  --theme-on-tertiary: #FFFFFF;
+  --theme-tertiary-container: #FEBA29;
+  --theme-on-tertiary-container: #3D2700;
+  --theme-error: #BA1A1A;
+  --theme-on-error: #FFFFFF;
+  --theme-error-container: #FFDAD6;
+  --theme-on-error-container: #690005;
+  --theme-error-bright: #C92A2C;
+  --theme-on-error-bright: #FFFFFF;
+  --theme-background: #F3F6FA;
+  --theme-on-background: #0F172A;
+  --theme-surface: #F3F6FA;
+  --theme-surface-dim: #E5EBF3;
+  --theme-surface-bright: #E1E7F0;
+  --theme-surface-container-lowest: #FFFFFF;
+  --theme-surface-container-low: #F8FAFD;
+  --theme-surface-container: #FFFFFF;
+  --theme-surface-container-high: #EBF0F7;
+  --theme-surface-container-highest: #DFE6F0;
+  --theme-on-surface: #0F172A;
+  --theme-surface-variant: #CBD5E1;
+  --theme-on-surface-variant: #475569;
+  --theme-outline: #64748B;
+  --theme-outline-variant: #CBD5E1;
+  --theme-inverse-surface: #1E293B;
+  --theme-inverse-on-surface: #F8FAFC;
+  --theme-inverse-primary: #7CE2FF;
+  --theme-gps: #0E8A38;
+  --theme-on-gps: #FFFFFF;
+  --theme-gps-container: #DCFCE7;
+  --theme-on-gps-container: #065F26;
+  --theme-dead-reckoning: #C2410C;
+  --theme-on-dead-reckoning: #FFFFFF;
+  --theme-dead-reckoning-container: #FFEDD5;
+  --theme-on-dead-reckoning-container: #7C2D12;
+  --theme-fusion: #1D4ED8;
+  --theme-on-fusion: #FFFFFF;
+  --theme-fusion-container: #DBEAFE;
+  --theme-on-fusion-container: #1E3A8A;
+}
+
+.dark {
+  --theme-primary: #AEECFF;
+  --theme-on-primary: #003641;
+  --theme-primary-container: #00D8FF;
+  --theme-on-primary-container: #005A6C;
+  --theme-secondary: #B6C4FF;
+  --theme-on-secondary: #05297A;
+  --theme-secondary-container: #264191;
+  --theme-on-secondary-container: #9DB2FF;
+  --theme-tertiary: #FFDDA7;
+  --theme-on-tertiary: #422D00;
+  --theme-tertiary-container: #FEBA29;
+  --theme-on-tertiary-container: #6D4C00;
+  --theme-error: #FFB3AD;
+  --theme-on-error: #68000A;
+  --theme-error-container: #930013;
+  --theme-on-error-container: #FFDAD7;
+  --theme-error-bright: #DD3739;
+  --theme-on-error-bright: #060606;
+  --theme-background: #0C1322;
+  --theme-on-background: #DCE2F8;
+  --theme-surface: #0C1322;
+  --theme-surface-dim: #0C1322;
+  --theme-surface-bright: #32394A;
+  --theme-surface-container-lowest: #070E1D;
+  --theme-surface-container-low: #151B2B;
+  --theme-surface-container: #191F2F;
+  --theme-surface-container-high: #232A3A;
+  --theme-surface-container-highest: #2E3545;
+  --theme-on-surface: #DCE2F8;
+  --theme-surface-variant: #3C494D;
+  --theme-on-surface-variant: #BBC9CE;
+  --theme-outline: #859398;
+  --theme-outline-variant: #3C494D;
+  --theme-inverse-surface: #DCE2F8;
+  --theme-inverse-on-surface: #293041;
+  --theme-inverse-primary: #00687B;
+  --theme-gps: #4AE176;
+  --theme-on-gps: #003915;
+  --theme-gps-container: #005321;
+  --theme-on-gps-container: #6BFF8F;
+  --theme-dead-reckoning: #FFB690;
+  --theme-on-dead-reckoning: #552100;
+  --theme-dead-reckoning-container: #783200;
+  --theme-on-dead-reckoning-container: #FFDBCA;
+  --theme-fusion: #ADC6FF;
+  --theme-on-fusion: #002E6A;
+  --theme-fusion-container: #004395;
+  --theme-on-fusion-container: #D8E2FF;
+}
+
+@theme inline {
+  --color-primary: var(--theme-primary);
+  --color-on-primary: var(--theme-on-primary);
+  --color-primary-container: var(--theme-primary-container);
+  --color-on-primary-container: var(--theme-on-primary-container);
+  --color-secondary: var(--theme-secondary);
+  --color-on-secondary: var(--theme-on-secondary);
+  --color-secondary-container: var(--theme-secondary-container);
+  --color-on-secondary-container: var(--theme-on-secondary-container);
+  --color-tertiary: var(--theme-tertiary);
+  --color-on-tertiary: var(--theme-on-tertiary);
+  --color-tertiary-container: var(--theme-tertiary-container);
+  --color-on-tertiary-container: var(--theme-on-tertiary-container);
+  --color-error: var(--theme-error);
+  --color-on-error: var(--theme-on-error);
+  --color-error-container: var(--theme-error-container);
+  --color-on-error-container: var(--theme-on-error-container);
+  --color-error-bright: var(--theme-error-bright);
+  --color-on-error-bright: var(--theme-on-error-bright);
+  --color-background: var(--theme-background);
+  --color-on-background: var(--theme-on-background);
+  --color-surface: var(--theme-surface);
+  --color-surface-dim: var(--theme-surface-dim);
+  --color-surface-bright: var(--theme-surface-bright);
+  --color-surface-container-lowest: var(--theme-surface-container-lowest);
+  --color-surface-container-low: var(--theme-surface-container-low);
+  --color-surface-container: var(--theme-surface-container);
+  --color-surface-container-high: var(--theme-surface-container-high);
+  --color-surface-container-highest: var(--theme-surface-container-highest);
+  --color-on-surface: var(--theme-on-surface);
+  --color-surface-variant: var(--theme-surface-variant);
+  --color-on-surface-variant: var(--theme-on-surface-variant);
+  --color-outline: var(--theme-outline);
+  --color-outline-variant: var(--theme-outline-variant);
+  --color-inverse-surface: var(--theme-inverse-surface);
+  --color-inverse-on-surface: var(--theme-inverse-on-surface);
+  --color-inverse-primary: var(--theme-inverse-primary);
+  --color-gps: var(--theme-gps);
+  --color-on-gps: var(--theme-on-gps);
+  --color-gps-container: var(--theme-gps-container);
+  --color-on-gps-container: var(--theme-on-gps-container);
+  --color-dead-reckoning: var(--theme-dead-reckoning);
+  --color-on-dead-reckoning: var(--theme-on-dead-reckoning);
+  --color-dead-reckoning-container: var(--theme-dead-reckoning-container);
+  --color-on-dead-reckoning-container: var(--theme-on-dead-reckoning-container);
+  --color-fusion: var(--theme-fusion);
+  --color-on-fusion: var(--theme-on-fusion);
+  --color-fusion-container: var(--theme-fusion-container);
+  --color-on-fusion-container: var(--theme-on-fusion-container);
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-title: "Space Grotesk", sans-serif;
+  --font-body: "Ubuntu", sans-serif;
+  --font-label: "Ubuntu", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --spacing-page-margin: 16px;
+}
+
+@utility text-display-lg {
+  font-size: 44px;
+  line-height: 48px;
+  letter-spacing: -0.5px;
+  font-weight: 700;
+}
+
+@utility text-display-lg-mobile {
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+}
+
+@utility text-headline-lg {
+  font-size: 36px;
+  line-height: 42px;
+  letter-spacing: -0.25px;
+  font-weight: 700;
+}
+
+@utility text-headline-lg-mobile {
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: -0.2px;
+  font-weight: 700;
+}
+
+@utility text-headline-md {
+  font-size: 20px;
+  line-height: 26px;
+  letter-spacing: -0.1px;
+  font-weight: 600;
+}
+
+@utility text-title-lg {
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+
+@utility text-title-md {
+  font-size: 16px;
+  line-height: 22px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+
+@utility text-body-lg {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-body-md {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-label-lg {
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0.2px;
+  font-weight: 600;
+}
+
+@utility text-label-md {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.3px;
+  font-weight: 600;
+}
+
+@utility text-label-sm {
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.4px;
+  font-weight: 500;
+}
+
+@utility text-mono-md {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+@utility text-mono-sm {
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+html, body {
+  font-family: "Ubuntu", sans-serif;
+  background-color: var(--theme-surface-dim);
+  color: var(--theme-on-surface);
+}
